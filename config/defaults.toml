@@ -1,0 +1,6 @@
+[scan]
+connect_timeout_seconds = 0.75
+allowed_ports = [22, 80, 443, 445, 3389, 5432, 3306, 8080]
+
+[storage]
+database_path = "network_sentinel.sqlite3"
